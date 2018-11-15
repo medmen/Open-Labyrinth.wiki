@@ -6,3 +6,7 @@ So i offered to check whether olab could be transformed into a php7 aware/compat
 
 At first it seemed to be only a matter of the installer - it still uses the now deprecated mysql extension. So conversion to mysqli seemed the easiest choice here. Even though there are helper tools out there, it turned out that only a few tweaks to the installer were necessary to get it running in PHP7 :)
 
+# Why not move to olab4
+
+olab4 is a complete rewrite yet far away from being ready to fly (as far as i understand).
+Also from reading pages related to the project it seems to me that the scope of the project is going far beyond the ideas of olab3. 
