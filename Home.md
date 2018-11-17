@@ -7,5 +7,5 @@ See [why](why) section if you want to know backgrounds on this...
 # Steps:
 ## Step 1 - [Installer](installer)
 ## Step 2 - [replace Kohana with Koseven](koseven)
-## Step 3 - adjust olab application
+## Step 3 - [adjust olab application](olab)
 
